@@ -1,0 +1,40 @@
+{
+  "entities": {
+    "ShowInfo": {
+      "title": "ShowInfo",
+      "description": "General information and rules for the survival show",
+      "type": "object"
+    },
+    "DebutGroup": {
+      "title": "DebutGroup",
+      "description": "Debut group members, positions, profiles, and cover",
+      "type": "object"
+    },
+    "ContestantsSection": {
+      "title": "ContestantsSection",
+      "description": "List of 22 contestants in the show",
+      "type": "object",
+      "properties": {
+        "list": {
+          "type": "array"
+        }
+      }
+    },
+    "MissionsSection": {
+      "title": "MissionsSection",
+      "description": "All 7 survival show missions and evaluation score tables",
+      "type": "object",
+      "properties": {
+        "list": {
+          "type": "array"
+        }
+      }
+    }
+  },
+  "firestore": {
+    "/survival_shows/{showId}/sections/{sectionId}": {
+      "schema": "ShowInfo",
+      "description": "Modular section documents preventing 1MB document limit violations"
+    }
+  }
+}

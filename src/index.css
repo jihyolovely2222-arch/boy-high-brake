@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .glow-pink {
+    box-shadow: 0 0 15px rgba(236, 72, 153, 0.45), 0 0 30px rgba(236, 72, 153, 0.2);
+  }
+  .glow-violet {
+    box-shadow: 0 0 15px rgba(139, 92, 246, 0.45), 0 0 30px rgba(139, 92, 246, 0.2);
+  }
+  .glow-fuchsia {
+    box-shadow: 0 0 15px rgba(217, 70, 239, 0.45), 0 0 30px rgba(217, 70, 239, 0.2);
+  }
+  .glow-gold {
+    box-shadow: 0 0 20px rgba(245, 158, 11, 0.55), 0 0 40px rgba(245, 158, 11, 0.25);
+  }
+  .text-glow-gold {
+    text-shadow: 0 0 10px rgba(245, 158, 11, 0.8), 0 0 20px rgba(245, 158, 11, 0.4);
+  }
+  .text-glow-pink {
+    text-shadow: 0 0 10px rgba(236, 72, 153, 0.8), 0 0 20px rgba(236, 72, 153, 0.4);
+  }
+  .text-glow-violet {
+    text-shadow: 0 0 10px rgba(139, 92, 246, 0.8), 0 0 20px rgba(139, 92, 246, 0.4);
+  }
+}
+
+/* Custom scrollbars matching Vibrant Palette */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #fdf2f8;
+}
+::-webkit-scrollbar-thumb {
+  background: #f472b6;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #db2777;
+}
+

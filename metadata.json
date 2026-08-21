@@ -1,0 +1,8 @@
+{
+  "name": "K-Pop Survival Reality",
+  "description": "เว็บแอปพลิเคชันบันทึกและจัดการข้อมูลรายการเรียลลิตี้โชว์ K-POP BOY HIGH: Break the Grede พร้อมระบบจัดอันดับ ภารกิจ โหมดแก้ไข และ Cloud Sync ผ่าน Firebase Firestore",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
